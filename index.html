@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K Gayathri | Portfolio - Intelligent Systems Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-theme="dark">
+    <nav id="navbar">
+        <div class="container nav-content">
+            <div class="logo">K GAYATHRI</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Work</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Connect</a></li>
+                <li><button class="theme-toggle" id="theme-toggle"><i class="fas fa-moon"></i></button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+                <h1 class="reveal">Engineering the Future of <span
+                        style="background: var(--accent-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Intelligent
+                        Systems.</span></h1>
+                <p class="reveal">I build software that bridges the gap between complex algorithms and real-world
+                    impact—from securing global recruitment to optimizing food logistics with AI.</p>
+                <div class="cta-group reveal">
+                    <a href="#projects" class="btn btn-primary">Explore My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" style="padding: 100px 0;">
+            <div class="container">
+                <div class="reveal">
+                    <h2 style="font-size: 3rem; margin-bottom: 2rem;">Solving problems that <span
+                            style="color: var(--accent-color)">matter.</span></h2>
+                    <p style="font-size: 1.25rem; color: var(--text-secondary); max-width: 800px; line-height: 1.7;">
+                        A Motivated graduate with Strong Foundations, I don't just write code; I design solutions. My
+                        focus is on <strong>Java</strong>, <strong>DSA</strong>, and <strong>AI/ML</strong>. I've built
+                        19+ projects that range from precision agriculture AI to enterprise-level ERP systems. I'm
+                        driven by the goal of joining a high-impact team where I can solve complex technical challenges
+                        during my placements.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" style="padding: 100px 0;">
+            <div class="container">
+                <div class="reveal">
+                    <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Project Gallery</h2>
+                    <p style="color: var(--text-secondary); margin-bottom: 3rem;">A comprehensive showcase of my 19+
+                        repositories.</p>
+                </div>
+
+                <div class="filter-group reveal">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="ai">AI & ML</button>
+                    <button class="filter-btn" data-filter="java">Java & ERP</button>
+                    <button class="filter-btn" data-filter="web">Full-Stack</button>
+                    <button class="filter-btn" data-filter="analysis">Analysis</button>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- AI & ML -->
+                    <div class="project-card reveal" data-category="ai">
+                        <span class="project-tag">AI & Agriculture</span>
+                        <h3>Precision Agriculture: Soil & Crop Intelligence</h3>
+                        <p>An AI system that analyzes soil components to recommend the most optimal crops, enhancing
+                            yield through data-driven decisions.</p>
+                        <div class="project-meta">
+                            <span class="meta-pill">Python</span><span class="meta-pill">Scikit-Learn</span><span
+                                class="meta-pill">Data Analysis</span>
+                        </div>
+                        <div class="project-links"><a
+                                href="https://github.com/Gayathri-kavala/Soil-Identification-Crop-Recommendation-System"
+                                target="_blank" class="project-link"><i class="fab fa-github"></i> Source</a></div>
+                    </div>
+
+                    <div class="project-card reveal" data-category="ai">
+                        <span class="project-tag">AI & Sustainability</span>
+                        <h3>Eco-Vision: Smart Recyclable Detection</h3>
+                        <p>Image recognition tool designed to help users identify and sort recyclable waste efficiently
+                            using computer vision.</p>
+                        <div class="project-meta">
+                            <span class="meta-pill">TensorFlow</span><span class="meta-pill">OpenCV</span><span
+                                class="meta-pill">AI</span>
+                        </div>
+                        <div class="project-links"><a href="https://github.com/Gayathri-kavala/recyclable-finder"
+                                target="_blank" class="project-link"><i class="fab fa-github"></i> Source</a></div>
+                    </div>
+
+                    <div class="project-card reveal" data-category="ai">
+                        <span class="project-tag">AI & Travel</span>
+                        <h3>Intelligent Voyage Planner</h3>
+                        <p>AI-powered travel assistant that generates personalized itineraries based on user preferences
+                            and historical data.</p>
+                        <div class="project-meta">
+                            <span class="meta-pill">Python</span><span class="meta-pill">NLP</span><span
+                                class="meta-pill">Generative AI</span>
+                        </div>
+                        <div class="project-links"><a href="https://github.com/Gayathri-kavala/ai-based-travel-planner"
+                                target="_blank" class="project-link"><i class="fab fa-github"></i> Source</a></div>
+                    </div>
+
+                    <div class="project-card reveal" data-category="ai">
+                        <span class="project-tag">AI & Career</span>
+                        <h3>AI Career Architect (JobPrep GPT)</h3>
+                        <p>LLM-integrated platform providing real-time resume analysis and technical interview prep
+                            simulations.</p>
+                        <div class="project-meta">
+                            <span class="meta-pill">OpenAI</span><span class="meta-pill">Flask</span><span
+                                class="meta-pill">Python</span>
+                        </div>
+                        <div class="project-links"><a href="https://github.com/Gayathri-kavala/jobprep-gpt"
+                                target="_blank" class="project-link"><i class="fab fa-github"></i> Source</a></div>
+                    </div>
+
+                    <!-- Java & ERP -->
+                    <div class="project-card reveal" data-category="java">
+                        <span class="project-tag">Recruitment Integrity</span>
+                        <h3>Enterprise Scam Detection Suite</h3>
+                        <p>A Java-based security system that analyzes recruitment metadata to identify and flag
+                            fraudulent job postings.</p>
+                        <div class="project-meta">
+                            <span class="meta-pill">Java</span><span class="meta-pill">Security</span><span
+                                class="meta-pill">Swing</span>
+                        </div>
+                        <div class="project-links"><a
+                                href="https://github.com/Gayathri-kavala/Spam-job-detection-system" target="_blank"
+                                class="project-link"><i class="fab fa-github"></i> Source</a></div>
+                    </div>
+
+                    <div class="project-card reveal" data-category="java">
+                        <span class="project-tag">Education ERP</span>
+                        <h3>Academic & Hostel Management Suite</h3>
+                        <p>JavaFX-based ERP for automating attendance, billing, and record management in educational
+                            institutions.</p>
+                        <div class="project-meta">
+                            <span class="meta-pill">JavaFX</span><span class="meta-pill">Maven</span><span
+                                class="meta-pill">SQLite</span>
+                        </div>
+                        <div class="project-links"><a href="https://github.com/Gayathri-kavala/hostel-management-system"
+                                target="_blank" class="project-link"><i class="fab fa-github"></i> Source</a></div>
+                    </div>
+
+                    <div class="project-card reveal" data-category="java">
+                        <span class="project-tag">Healthcare IT</span>
+                        <h3>Healthcare Administration System</h3>
+                        <p>Java desktop application designed to streamline patient records and appointment scheduling.
+                        </p>
+                        <div class="project-meta">
+                            <span class="meta-pill">Core Java</span><span class="meta-pill">OOP</span><span
+                                class="meta-pill">DBMS</span>
+                        </div>
+                        <div class="project-links"><a
+                                href="https://github.com/Gayathri-kavala/hospital-management-system" target="_blank"
+                                class="project-link"><i class="fab fa-github"></i> Source</a></div>
+                    </div>
+
+                    <div class="project-card reveal" data-category="java">
+                        <span class="project-tag">HR Tech</span>
+                        <h3>Enterprise Workforce Management</h3>
+                        <p>A modular system for managing employee lifecycles, payroll, and performance tracking using
+                            Java.</p>
+                        <div class="project-meta">
+                            <span class="meta-pill">Java</span><span class="meta-pill">Collections</span><span
+                                class="meta-pill">JDBC</span>
+                        </div>
+                        <div class="project-links"><a href="https://github.com/Gayathri-kavala/employee-mgt-sys"
+                                target="_blank" class="project-link"><i class="fab fa-github"></i> Source</a></div>
+                    </div>
+
+                    <!-- Full-Stack & Web -->
+                    <div class="project-card reveal" data-category="web">
+                        <span class="project-tag">Social Impact</span>
+                        <h3>Zero-Hunger Logistics Platform</h3>
+                        <p>Full-stack tracker for redistributing surplus mess food to NGOs, optimizing the donation
+                            supply chain.</p>
+                        <div class="project-meta">
+                            <span class="meta-pill">Node.js</span><span class="meta-pill">React</span><span
+                                class="meta-pill">Express</span>
+                        </div>
+                        <div class="project-links"><a href="https://github.com/Gayathri-kavala/food-NGO-system-tracker"
+                                target="_blank" class="project-link"><i class="fab fa-github"></i> Source</a></div>
+                    </div>
+
+                    <div class="project-card reveal" data-category="web">
+                        <span class="project-tag">Entertainment</span>
+                        <h3>CineMatch: Movie Discovery Platform</h3>
+                        <p>An IMDB-clone that allows users to discover, rate, and track their favorite cinematic
+                            content.</p>
+                        <div class="project-meta">
+                            <span class="meta-pill">JavaScript</span><span class="meta-pill">API</span><span
+                                class="meta-pill">Tailwind</span>
+                        </div>
+                        <div class="project-links"><a href="https://github.com/Gayathri-kavala/imdb-clone"
+                                target="_blank" class="project-link"><i class="fab fa-github"></i> Source</a></div>
+                    </div>
+
+                    <div class="project-card reveal" data-category="web">
+                        <span class="project-tag">EdTech</span>
+                        <h3>SkillBridge: Knowledge Exchange</h3>
+                        <p>A skill-bartering platform where users can exchange expertise in a decentralized environment.
+                        </p>
+                        <div class="project-meta">
+                            <span class="meta-pill">Full-Stack</span><span class="meta-pill">Community</span>
+                        </div>
+                        <div class="project-links"><a href="https://github.com/Gayathri-kavala/skill-barter"
+                                target="_blank" class="project-link"><i class="fab fa-github"></i> Source</a></div>
+                    </div>
+
+                    <!-- Analysis & Foundations -->
+                    <div class="project-card reveal" data-category="analysis">
+                        <span class="project-tag">Business Intelligence</span>
+                        <h3>Strategic Sales Intelligence Dashboard</h3>
+                        <p>Data visualization project focused on identifying sales trends and forecasting growth
+                            patterns.</p>
+                        <div class="project-meta">
+                            <span class="meta-pill">Data Viz</span><span class="meta-pill">Analytics</span><span
+                                class="meta-pill">Excel/SQL</span>
+                        </div>
+                        <div class="project-links"><a href="https://github.com/Gayathri-kavala/sales-dashboard-project"
+                                target="_blank" class="project-link"><i class="fab fa-github"></i> Source</a></div>
+                    </div>
+
+                    <div class="project-card reveal" data-category="analysis">
+                        <span class="project-tag">Strategic Research</span>
+                        <h3>DevRel Competitor Intelligence Report</h3>
+                        <p>A comprehensive analysis of DevRel strategies and competitive positioning for tech platforms.
+                        </p>
+                        <div class="project-meta">
+                            <span class="meta-pill">Analysis</span><span class="meta-pill">Strategy</span>
+                        </div>
+                        <div class="project-links"><a
+                                href="https://github.com/Gayathri-kavala/clode-devrel-competitor-analysis"
+                                target="_blank" class="project-link"><i class="fab fa-github"></i> Source</a></div>
+                    </div>
+
+                    <div class="project-card reveal" data-category="java">
+                        <span class="project-tag">Algorithmic Mastery</span>
+                        <h3>Core Algorithmic Toolkit (DSA)</h3>
+                        <p>A collection of optimized data structure implementations including LinkedLists, Trees, and
+                            Sorting algorithms.</p>
+                        <div class="project-meta">
+                            <span class="meta-pill">Java</span><span class="meta-pill">DSA</span><span
+                                class="meta-pill">Efficiency</span>
+                        </div>
+                        <div class="project-links"><a href="https://github.com/Gayathri-kavala/java-LinkedList-"
+                                target="_blank" class="project-link"><i class="fab fa-github"></i> Source</a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" style="padding: 100px 0;">
+            <div class="container">
+                <h2 class="reveal" style="font-size: 2.5rem; margin-bottom: 3rem;">Technical Toolkit</h2>
+                <div class="skills-grid">
+                    <div class="skill-category reveal">
+                        <h4>Programming</h4>
+                        <div class="skill-list">
+                            <span class="skill-chip">Java</span><span class="skill-chip">Python</span><span
+                                class="skill-chip">JavaScript</span><span class="skill-chip">C++</span>
+                        </div>
+                    </div>
+                    <div class="skill-category reveal">
+                        <h4>Tools</h4>
+                        <div class="skill-list">
+                            <span class="skill-chip">Git</span><span class="skill-chip">GitHub</span><span
+                                class="skill-chip">VS Code</span><span class="skill-chip">Maven</span>
+                        </div>
+                    </div>
+                    <div class="skill-category reveal">
+                        <h4>Concepts</h4>
+                        <div class="skill-list">
+                            <span class="skill-chip">DSA</span><span class="skill-chip">OOPs</span><span
+                                class="skill-chip">System Design</span><span class="skill-chip">Agile</span>
+                        </div>
+                    </div>
+                    <div class="skill-category reveal">
+                        <h4>Databases</h4>
+                        <div class="skill-list">
+                            <span class="skill-chip">SQL</span><span class="skill-chip">MySQL</span><span
+                                class="skill-chip">SQLite</span><span class="skill-chip">PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" style="padding: 100px 0; background: var(--surface-color);">
+            <div class="container">
+                <div class="contact-minimal reveal">
+                    <h2>Ready to build?</h2>
+                    <p style="color: var(--text-secondary); margin-bottom: 2rem;">I'm actively looking for opportunities
+                        to contribute to high-impact engineering teams. Let's start a conversation.</p>
+                    <div class="social-flex">
+                        <a href="https://www.linkedin.com/in/gayathri-kavala-231b1a275/" target="_blank"
+                            class="social-icon"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Gayathri-kavala" target="_blank" class="social-icon"><i
+                                class="fab fa-github"></i></a>
+                        <a href="mailto:gayathrikavala0@gmail.com" class="social-icon"><i
+                                class="fas fa-envelope"></i></a>
+                        <a href="tel:8660555672" class="social-icon"><i class="fas fa-phone"></i></a>
+                    </div>
+                    <a href="mailto:gayathrikavala0@gmail.com" class="btn btn-primary" style="margin-top: 1rem;">Send me
+                        an Email</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer
+        style="padding: 3rem 0; text-align: center; font-size: 0.85rem; color: var(--text-secondary); border-top: 1px solid var(--glass-border);">
+        <p>&copy; 2024 K Gayathri. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
